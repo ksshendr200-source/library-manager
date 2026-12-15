@@ -1,0 +1,24 @@
+[project]
+name = "library-manager"
+version = "1.0.0"
+description = "Приложение для учёта библиотечного фонда"
+authors = [
+    {name = "Шендрик Ксения",email = "ks.shendr.200@gmail.com"}
+]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "loguru (>=0.8.0,<0.9.0)",
+    "pydantic (>=2.14.4,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "pytest-cov (>=7.1.0,<8.0.0)",
+    "pyinstaller (>=6.22.3,<7.0.0)"
+]
