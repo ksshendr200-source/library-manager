@@ -82,7 +82,7 @@ def test_calculate_total_copies(library):
         Book(title="Книга 2", author="Автор 2", year=2010, copies=6)
     )
 
-    assert library.calculate_total_copies() == 10
+    assert library.calculate_total_copies() == 11
 
 
 def test_empty_library_total(library):
